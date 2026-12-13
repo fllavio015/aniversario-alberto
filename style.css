@@ -147,6 +147,8 @@ body{
 .tile:nth-child(3) .tile-ic{background:#e8f1ff;color:#2f6fcf}
 .tile:nth-child(4) .tile-ic{background:#f6e9ff;color:#8b3fc7}
 .tile-ic .ic{width:22px;height:22px}
+.credit{margin:10px 0 0;text-align:center;font-size:10.5px;color:var(--muted);opacity:.8}
+.credit a{color:inherit}
 
 /* ---------- Modal ---------- */
 .modal{position:fixed;inset:0;z-index:20;display:grid;place-items:end center;background:rgba(5,15,8,.6);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);animation:fade .25s ease}

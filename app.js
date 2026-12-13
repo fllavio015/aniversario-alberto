@@ -4,7 +4,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var STORE_KEY = "convite-alberto-rsvp";
   var MENU_AT = 10.0;       // segundo do vídeo em que o menu aparece (placa já visível)
-  var MUSIC_VOL = 0.55;
+  var MUSIC_VOL = 0.7;
 
   var video = $("video"), intro = $("intro"), menu = $("menu"), finalFrame = $("finalFrame");
   var btnSkip = $("btnSkip"), btnSound = $("btnSound"), music = $("music");
