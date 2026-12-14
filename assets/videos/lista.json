@@ -1,0 +1,82 @@
+[
+ {
+  "id": "oi-alberto",
+  "titulo": "Oi, Alberto!",
+  "duracao": 30
+ },
+ {
+  "id": "a-descoberta",
+  "titulo": "A descoberta",
+  "duracao": 10
+ },
+ {
+  "id": "a-grande-mira",
+  "titulo": "A grande mira",
+  "duracao": 10
+ },
+ {
+  "id": "a-hora-da-aventura",
+  "titulo": "A hora da aventura",
+  "duracao": 10
+ },
+ {
+  "id": "a-magia-do-mundo-jurassico",
+  "titulo": "A magia do mundo jurássico",
+  "duracao": 10
+ },
+ {
+  "id": "aventura-magica",
+  "titulo": "Aventura mágica",
+  "duracao": 10
+ },
+ {
+  "id": "meu-amigo-bratossauro",
+  "titulo": "Meu amigo bratossauro",
+  "duracao": 10
+ },
+ {
+  "id": "o-balao",
+  "titulo": "O balão",
+  "duracao": 8
+ },
+ {
+  "id": "o-bolo",
+  "titulo": "O bolo",
+  "duracao": 10
+ },
+ {
+  "id": "o-espirro",
+  "titulo": "O espirro",
+  "duracao": 10
+ },
+ {
+  "id": "o-grande-dia",
+  "titulo": "O grande dia",
+  "duracao": 10
+ },
+ {
+  "id": "o-grande-e-forte-t-rex",
+  "titulo": "O grande e forte T-Rex",
+  "duracao": 10
+ },
+ {
+  "id": "o-misterio-da-rocha",
+  "titulo": "O mistério da rocha",
+  "duracao": 8
+ },
+ {
+  "id": "t-rex-trapalhao",
+  "titulo": "T-Rex trapalhão",
+  "duracao": 10
+ },
+ {
+  "id": "venha-comigo",
+  "titulo": "Venha comigo!",
+  "duracao": 10
+ },
+ {
+  "id": "voa-balao",
+  "titulo": "Voa balão",
+  "duracao": 10
+ }
+]
