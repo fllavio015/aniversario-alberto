@@ -25,13 +25,33 @@
   "duracao": 10
  },
  {
+  "id": "a-pinhata",
+  "titulo": "A pinhata",
+  "duracao": 10
+ },
+ {
+  "id": "ache-o-rugido-interior",
+  "titulo": "Ache o rugido interior",
+  "duracao": 10
+ },
+ {
+  "id": "aventura-cinematografica",
+  "titulo": "Aventura cinematográfica",
+  "duracao": 10
+ },
+ {
   "id": "aventura-magica",
   "titulo": "Aventura mágica",
   "duracao": 10
  },
  {
   "id": "meu-amigo-bratossauro",
-  "titulo": "Meu amigo bratossauro",
+  "titulo": "Meu amigo braquiossauro",
+  "duracao": 10
+ },
+ {
+  "id": "meu-amigo-t-rex-e-o-balaao-magico",
+  "titulo": "Meu amigo T-Rex e o balão mágico",
   "duracao": 10
  },
  {
@@ -42,6 +62,11 @@
  {
   "id": "o-bolo",
   "titulo": "O bolo",
+  "duracao": 10
+ },
+ {
+  "id": "o-convite",
+  "titulo": "O convite",
   "duracao": 10
  },
  {
@@ -63,6 +88,36 @@
   "id": "o-misterio-da-rocha",
   "titulo": "O mistério da rocha",
   "duracao": 8
+ },
+ {
+  "id": "o-passeio",
+  "titulo": "O passeio",
+  "duracao": 10
+ },
+ {
+  "id": "ola",
+  "titulo": "Olá",
+  "duracao": 10
+ },
+ {
+  "id": "ops-1",
+  "titulo": "Ops!",
+  "duracao": 10
+ },
+ {
+  "id": "pachelossauro-desastrado",
+  "titulo": "Paquicefalossauro desastrado",
+  "duracao": 10
+ },
+ {
+  "id": "pegue-o-bolo",
+  "titulo": "Pegue o bolo",
+  "duracao": 10
+ },
+ {
+  "id": "piquenique",
+  "titulo": "Piquenique",
+  "duracao": 10
  },
  {
   "id": "t-rex-trapalhao",
